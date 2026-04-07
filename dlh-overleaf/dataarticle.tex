@@ -1,0 +1,138 @@
+% =====================================================================
+%  DLH Journal -- Data Article Template
+%  Compiles under pdfLaTeX, XeLaTeX, or LuaLaTeX
+%
+%  IMPORTANT: This template follows the strict outline prescribed by
+%  the journal for data articles. Do NOT rename, reorder, or remove
+%  the numbered sections; fill in the body of each.
+% =====================================================================
+\documentclass{dlh}
+\addbibresource{references.bib}
+
+\begin{document}
+
+\dlhmeta
+  {Dataset Title}
+  {Jane Q.\ Historian \dlhorcid{0000-0001-2345-6789}}
+  {University of Example}
+  {1}
+  {2026}
+  {10.0000/dlh.0000}
+  {dataset, legal records, XML, TEI, early modern}
+  {Replace this placeholder with a 200--300 word abstract describing the dataset: its provenance, scope, structure, and the research questions it enables. State any restrictions on access and the repository in which it has been deposited.}
+
+% =====================================================================
+\section{Overview}
+
+\subsection{Repository location}
+
+Persistent identifier and repository (e.g.\ Zenodo, DANS, figshare). Include the DOI as a hyperlink.\footnote{If footnotes are used, they appear at the foot of the page in 9-point type.}
+
+\subsection{Context}
+
+Brief account of the project or research context in which the dataset was produced.
+
+% =====================================================================
+\section{Method}
+
+\subsection{Steps}
+
+Sequential description of how the dataset was assembled, from source selection through to final encoding. Refer to figures and tables directly in the prose, as in Figure~\ref{fig:source} and Table~\ref{tab:schema}.
+
+% --- Table example --------------------------------------------------
+% House style: caption ABOVE the table, 9 pt italics.
+
+\begin{table}[h]
+  \caption{Table 1: Sample of the dataset's record structure. Source: author's compilation.}
+  \label{tab:schema}
+  \centering
+  \begin{tabular}{lll}
+    \toprule
+    Field        & Type     & Example                       \\
+    \midrule
+    record\_id   & integer  & 4732                          \\
+    territory    & string   & Bern                          \\
+    date         & date     & 1528-02-07                    \\
+    type         & string   & Ordnung                       \\
+    subject      & string   & Kirchenorganisation           \\
+    archive\_ref & string   & StAB, A I 479, fol.\ 1v--10v  \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% --- Figure example -------------------------------------------------
+% House style: caption BELOW the image, 9 pt italics.
+
+\begin{figure}[h]
+  \centering
+  % \includegraphics[width=0.7\textwidth]{figures/source-sample.png}
+  \fbox{\rule{0pt}{4cm}\rule{8cm}{0pt}}  % placeholder; delete when ready
+  \caption{Figure 1: Sample folio from the source corpus. Source: Staatsarchiv Bern, A I 479.}
+  \label{fig:source}
+\end{figure}
+
+\subsection{Strategy (optional)}
+
+Higher-level rationale, where this is not self-evident from the steps. This subsection may be omitted.
+
+\subsection{Quality control}
+
+Validation procedures, error rates, sampling checks, inter-annotator agreement where relevant.
+
+% =====================================================================
+\section{Description}
+
+\subsection{Object name}
+
+Canonical name of the dataset.
+
+\subsection{Format names and versions}
+
+E.g.\ TEI-XML P5; CSV (UTF-8); GeoJSON.
+
+\subsection{Creation dates}
+
+Date range during which the dataset was compiled.
+
+\subsection{Dataset creators}
+
+Full names, affiliations, and ORCID identifiers.
+
+\subsection{Languages}
+
+Languages represented in the dataset.
+
+\subsection{Size}
+
+Number of records, file count, total size on disk.
+
+% =====================================================================
+\section{Reuse potential}
+
+Anticipated re-uses, downstream research questions, and any caveats prospective users should bear in mind.
+
+% =====================================================================
+\section{Acknowledgements}
+
+\subsection{Thanks}
+
+Persons and institutions to be acknowledged.
+
+\subsection{Funding statement}
+
+Grant numbers and funders.
+
+\subsection{Competing interests}
+
+Declaration of any competing interests, or a statement of their absence.
+
+\subsection{Author contributions (CRediT)}
+
+The contributions below follow the CRediT taxonomy.\footnote{See \url{https://credit.niso.org/}.}
+
+\creditroles
+
+% =====================================================================
+\printbibliography[title={Bibliography}]
+
+\end{document}

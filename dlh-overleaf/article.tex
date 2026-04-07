@@ -1,0 +1,111 @@
+% =====================================================================
+%  DLH Journal -- Research Article Template
+%  Compiles under pdfLaTeX, XeLaTeX, or LuaLaTeX
+% =====================================================================
+\documentclass{dlh}
+\addbibresource{references.bib}
+
+\begin{document}
+
+\dlhmeta
+  {Article Title}
+  {Jane Q.\ Historian \dlhorcid{0000-0001-2345-6789}}
+  {University of Example}
+  {1}                                          % issue
+  {2026}                                       % year
+  {10.0000/dlh.0000}                           % DOI
+  {legal history, digital methods, early modern, network analysis, archives}
+  {This is the abstract, which the guidelines stipulate should run to between 200 and 300 words. Replace this placeholder text with a concise summary of the contribution, stating the research question, the sources and methods employed, and the principal findings. The abstract should stand alone and require no reference to the body of the article.}
+
+% =====================================================================
+\section{Introduction}
+
+The body of the article begins here. Per house style, the first paragraph of each section is not indented; subsequent paragraphs are.\footnote{Footnotes appear at the foot of the page in 9-point type.}
+
+This second paragraph is indented automatically. Citations are placed in footnotes via \verb|\autocite|, which produces a Chicago-style footnote automatically.\autocite{example2024} Discursive notes use the ordinary \verb|\footnote| command, and a footnote may itself contain a citation.\footnote{For further discussion, see \autocite{example2024}.}
+
+% =====================================================================
+\section{Sources and methods}
+
+This is a placeholder section. Authors are free to add as many sections and subsections as the argument requires; please rename, reorder, or delete the section and subsections below. The journal does not prescribe a fixed structure between the introduction and the conclusion.
+
+\subsection{Archival corpus}
+
+Body text. Foreign terms such as \emph{Reichskammergericht} (Imperial Chamber Court) should be italicised on first use, with a translation in brackets directly after.
+
+\subsection{Digital workflow}
+
+Software cited in accordance with the journal's policy.\autocite{software2023}
+
+% --- Block quotation (over 25 words: indented, no quotation marks) --
+\begin{quoting}
+This is an example of a block quotation exceeding twenty-five words, which the house style requires to be set off from the main text by indentation on both sides and rendered without surrounding quotation marks, as shown here.
+\end{quoting}
+
+\subsection{Figures and tables}
+
+Refer to figures and tables directly in the prose, as in Figure~\ref{fig:example} and Table~\ref{tab:example}.
+
+% --- Table example --------------------------------------------------
+% House style: caption ABOVE the table, in 9 pt italics.
+% Leave one blank line above the caption, none between caption and table.
+
+\begin{table}[h]
+  \caption{Table 1: Example distribution of records by category. Source: author's compilation.}
+  \label{tab:example}
+  \centering
+  \begin{tabular}{lrr}
+    \toprule
+    Category & Count & Share (\%) \\
+    \midrule
+    First    & 120   & 40.0       \\
+    Second   & 180   & 60.0       \\
+    \midrule
+    Total    & 300   & 100.0      \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% --- Figure example -------------------------------------------------
+% House style: caption BELOW the image, in 9 pt italics.
+% Replace the placeholder \fbox with \includegraphics when ready.
+
+\begin{figure}[h]
+  \centering
+  % \includegraphics[width=0.7\textwidth]{figures/myimage.png}
+  \fbox{\rule{0pt}{4cm}\rule{8cm}{0pt}}  % placeholder; delete when ready
+  \caption{Figure 1: Example figure title. Source: author's compilation.}
+  \label{fig:example}
+\end{figure}
+
+% Leave one blank line after the figure environment to mark its end.
+
+% =====================================================================
+\section{Conclusion}
+
+Closing remarks.
+
+% =====================================================================
+\section*{Acknowledgements}
+\addcontentsline{toc}{section}{Acknowledgements}
+
+Persons and institutions to be acknowledged.
+
+\section*{Funding statement}
+Grant numbers and funders.
+
+\section*{Competing interests}
+Declaration of any competing interests, or a statement of their absence.
+
+% --- Author contributions: only required for multi-authored papers --
+% Delete this section entirely if the article is single-authored.
+\section*{Author contributions (CRediT)}
+
+The contributions below follow the CRediT taxonomy (\url{https://credit.niso.org/}).
+
+\creditroles
+
+% =====================================================================
+\printbibliography[title={Bibliography}]
+
+\end{document}
